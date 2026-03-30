@@ -3,3 +3,6 @@ numpy == 1.26.4
 ipykernel
 xgboost
 matplotlib
+torch
+imblearn
+pandas
