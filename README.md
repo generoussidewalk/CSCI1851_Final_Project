@@ -13,4 +13,4 @@ Our model uses intermediate fusion to combine dermoscopic image data and structu
 
 -- Run:
 Download dataset and locate it at data/csci-1851-final-project/
-Run model.ipynb top to bottom
+Run model.ipynb top to bottom.
